@@ -26,8 +26,8 @@ A **Condiment PLU** is a PLU intended to be added to another PLU as a topping or
 [Barcodes](https://en.wikipedia.org/wiki/Barcode) are a fundamental labeling system used in retail sales. There are several types of barcodes, 1D and 2D symbols, and multiple variations within each type. Europe and the United States have slightly different standards however an effort has been made to provide compatibility between European and US barcode standards.
 
 The most well known version of the barcode is the Universal Product Code or UPC which was introduced in the 1960s. The most common two types of UPC barcodes are UPC-A and the shorter UPC-E. The difference between the two is the format of the barcode and the number of digits. Both types of UPC specify two fields, the manufacturer identifier and the product identifier however the UPC-E uses a compressed format of the UPC-A in order to reduce the size of the barcode symbol. The UPC-A barcode is used in grocery stores while the UPC-E barcode used in convenience stores with single serve containers.
- - UPC-A  0 29000 07650 1    16 oz Planters Dry Roasted Peanuts Lightly salted
- - UPC-E  1215704            Aquafina bottled water 1L
+ - [UPC-A](http://www.onbarcode.com/upc_a/)  0 29000 07650 1    16 oz Planters Dry Roasted Peanuts Lightly salted
+ - [UPC-E](http://www.onbarcode.com/upc_e/)  1215704            Aquafina bottled water 1L
 
 ### See also
  - [The History of the Bar Code](https://www.smithsonianmag.com/innovation/history-bar-code-180956704/)
